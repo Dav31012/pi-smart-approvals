@@ -23,6 +23,8 @@ flagged command ──▶ reviewer model  ──▶ APPROVE  → runs silently
                                         └─ ESCALATE  → asks you (or blocks with no UI)
 ```
 
+![pi-smart-approvals demo — APPROVE runs silently, ESCALATE asks](https://raw.githubusercontent.com/Dav31012/pi-smart-approvals/main/docs/demo.gif)
+
 ## Install
 
 ```bash
