@@ -10,6 +10,13 @@ Pi ships no permission system. This extension adds one that behaves like Hermes 
 `approvals.mode: smart`: flagged shell commands are sent to a reviewer LLM, which answers
 `APPROVE`, `DENY` or `ESCALATE` in one word. Only uncertain cases reach you.
 
+- **No extra API key or service.** The reviewer is your chat model by default (`ctx.model`), so it
+  follows `/model` and model cycling — or pick any model already configured in Pi.
+- **Model verdict, not a rule list.** Rule-based gates ask/block on patterns; this asks a model
+  whether *this* command is safe in context, and escalates only when it is unsure.
+- **Zero runtime dependencies.** One TypeScript file using `node:*` built-ins only.
+- **Fails closed.** Escalations with no interactive UI (print/json/rpc) are blocked.
+
 ```
 flagged command ──▶ reviewer model  ──▶ APPROVE  → runs silently
                                         ├─ DENY      → blocked
@@ -22,8 +29,8 @@ flagged command ──▶ reviewer model  ──▶ APPROVE  → runs silently
 pi install npm:pi-smart-approvals
 ```
 
-Other ways: `pi install git:github.com/<you>/pi-smart-approvals`, `pi install ./local-checkout`,
-or try it without installing with `pi -e npm:pi-smart-approvals`.
+Other ways: `pi install git:github.com/Dav31012/pi-smart-approvals` or
+try it without installing with `pi -e npm:pi-smart-approvals`.
 
 Reload with `/reload` or restart Pi.
 
@@ -73,12 +80,22 @@ Environment overrides:
 A local reasoning model works too: no `reasoning` option is sent, so thinking is off and the
 16-token one-word verdict comes back directly.
 
+## How it compares
+
+| Approach | Examples | Behaviour |
+|---|---|---|
+| Rule gates | `pi-permission-system`, `@gotgenes/pi-permission-system`, `cc-safety-net`, `pi-hooks/permission` | Allow/deny/ask patterns; no model call, no context judgement |
+| Guardrails + sandbox | `@aliou/pi-guardrails`, `pi-sandbox` | File/path policies or OS-level isolation; different layer |
+| Model reviewers needing an external service | `pi-warden`, `pi-jev` (TypeSafe Jev / OpenRouter keys) | Model judgement, but a separate API key and service |
+| **pi-smart-approvals** | this package | Reviewer is your chat model — no extra key; `APPROVE` / `DENY` / `ESCALATE`, only uncertain commands ask you |
+
 ## Notes
 
 - Extensions run with your permissions; review the source before installing third-party ones.
   This extension has no runtime dependencies (only `node:*` built-ins).
-- It replaces rule-based permission extensions such as `pi-permission-system`: two gates both
-  run and the stricter prompt wins, so remove the other one (`pi remove npm:pi-permission-system`).
+- Don't stack it with rule-based permission extensions such as `pi-permission-system`: two gates
+  both run and the stricter prompt wins, so remove the other one
+  (`pi remove npm:pi-permission-system`).
 - The reviewer call is not added to Pi's session usage counter.
 
 ## License

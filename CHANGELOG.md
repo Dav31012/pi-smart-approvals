@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.2] - 2026-12-30
+
+### Changed
+
+- Description now states the selling points: reviewer is your chat model (no extra API key),
+  `APPROVE` / `DENY` / `ESCALATE`, only uncertain commands ask you.
+- README: "why this one" bullets, "How it compares" table against rule-based gates, guardrails and
+  external-service reviewers; removed the `<you>` placeholder in install instructions.
+- Added npm keywords: `permission`, `auto-approve`, `confirm`, `guardrails`, `command-safety`,
+  `llm-reviewer`, `unattended`, `yolo`.
+
 ## [0.1.1] - 2026-12-30
 
 ### Changed
