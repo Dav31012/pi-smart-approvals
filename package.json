@@ -1,6 +1,6 @@
 {
   "name": "pi-smart-approvals",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Hermes-style smart approvals for the Pi coding agent: an LLM reviewer (the chat model or one you pick) vets flagged shell commands before they run.",
   "type": "module",
   "license": "MIT",

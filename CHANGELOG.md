@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.1] - 2026-12-30
+
+### Changed
+
+- Compact reviewer prompts: system prompt 2,104 → 1,346 chars and the user prompt template
+  231 → 47 chars (plus the command itself). Roughly 40% fewer input tokens per flagged command
+  (~350 instead of ~590), same three-way rules and strict verdict parsing.
+
 ## [0.1.0] - 2026-12-30
 
 ### Added
