@@ -1,0 +1,40 @@
+{
+  "name": "pi-smart-approvals",
+  "version": "0.1.0",
+  "description": "Hermes-style smart approvals for the Pi coding agent: an LLM reviewer (the chat model or one you pick) vets flagged shell commands before they run.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Davide <177478936+Dav31012@users.noreply.github.com> (https://github.com/Dav31012)",
+  "homepage": "https://github.com/Dav31012/pi-smart-approvals#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dav31012/pi-smart-approvals.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dav31012/pi-smart-approvals/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "pi-coding-agent",
+    "permissions",
+    "approvals",
+    "safety",
+    "hermes"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/hermes-smart-approvals.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
