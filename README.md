@@ -1,5 +1,9 @@
 # pi-smart-approvals
 
+[![npm version](https://img.shields.io/npm/v/pi-smart-approvals)](https://www.npmjs.com/package/pi-smart-approvals)
+[![install with pi](https://img.shields.io/badge/pi-install%20npm%3Api--smart--approvals-blue)](https://pi.dev/packages/pi-smart-approvals)
+[![GitHub](https://img.shields.io/badge/GitHub-Dav31012%2Fpi--smart--approvals-181717?logo=github)](https://github.com/Dav31012/pi-smart-approvals)
+
 Hermes-style **smart approvals** for the [Pi coding agent](https://github.com/earendil-works/pi).
 
 Pi ships no permission system. This extension adds one that behaves like Hermes Agent's
