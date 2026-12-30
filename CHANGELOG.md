@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.3] - 2026-12-30
+
+### Changed
+
+- README: demo GIF showing APPROVE running silently and ESCALATE asking the user.
+
 ## [0.1.2] - 2026-12-30
 
 ### Changed

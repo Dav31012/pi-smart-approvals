@@ -1,6 +1,6 @@
 {
   "name": "pi-smart-approvals",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Hermes-style smart approvals for Pi: an LLM reviewer (your chat model, no extra API key) answers APPROVE, DENY or ESCALATE on flagged shell commands — only uncertain ones ask you.",
   "type": "module",
   "license": "MIT",
