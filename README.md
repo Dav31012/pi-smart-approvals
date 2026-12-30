@@ -11,9 +11,9 @@ Pi ships no permission system. This extension adds one that behaves like Hermes 
 `APPROVE`, `DENY` or `ESCALATE` in one word. Only uncertain cases reach you.
 
 ```
-flagged command ──▶ reviewer model (chat model by default) ──▶ APPROVE   → runs silently
-                                                             ├─ DENY      → blocked
-                                                             └─ ESCALATE  → asks you (or blocks with no UI)
+flagged command ──▶ reviewer model  ──▶ APPROVE  → runs silently
+                                        ├─ DENY      → blocked
+                                        └─ ESCALATE  → asks you (or blocks with no UI)
 ```
 
 ## Install
